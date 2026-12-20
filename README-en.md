@@ -1,6 +1,6 @@
 # To Do List (React + Vite)
 
-🌐 **Language:** English | [Українська](README.ua.md)
+🌐 **Language:** English | [Українська](README-ua.md)
 
 A learning pet project: a **To Do List** app built with **React** and **Vite**. The user adds tasks, marks finished ones, searches for the ones they need and deletes the ones they don't.
 
